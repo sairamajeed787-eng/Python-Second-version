@@ -1,0 +1,12 @@
+print(9+7)
+print('hello world')
+print('my name is saira')
+print(2+3)
+print(6/2)
+print(2*3)
+print(10-4) 
+print(10%3)
+
+print(10//3)
+print(2**3)
+print(10%3)
